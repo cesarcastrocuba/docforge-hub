@@ -1,0 +1,4 @@
+# The DocForge the hub is built with. Upgrading it is a reviewed pull request.
+version = 0.1.0
+source = git+https://github.com/cesarcastrocuba/docforge
+ref = main
