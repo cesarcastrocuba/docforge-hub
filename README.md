@@ -1,13 +1,39 @@
-# DocForge hub
+# DocForge Hub
 
-The catalog and portal of the DocForge example repositories: what DocForge
-makes, one page per document type, a diagram gallery, and every released
-example repository.
+The catalog of the repositories built with
+[DocForge](https://github.com/cesarcastrocuba/docforge), grouped by package.
+
+DocForge is organized as a core and packages: Architecture, Career,
+Presentations, Business and Generic. Each package has its own document types,
+templates, commands, diagrams and standards, and the DocForge site shows one
+invented sample of each type. The hub lists what goes further than a sample:
+example repositories with whole worked cases, each released with its documents
+and its own site.
+
+| Site | What it holds |
+| --- | --- |
+| DocForge | The tool: core, packages, types, templates, commands and samples |
+| DocForge Hub (this repository) | The catalog: every released example repository, by package |
+| Example sites | One per example repository, with its cases and downloads |
+
+## Catalog
+
+| Package | Repositories |
+| --- | --- |
+| Architecture | [DocForge solutions architecture examples](https://github.com/cesarcastrocuba/docforge-solutions-architecture): six worked cases from the *Solutions Architecture Handbook* |
+| Career | None yet; the DocForge site shows the samples |
+| Presentations | None yet; the DocForge site shows the samples |
+
+Business and Generic do not take example repositories; their samples are on the
+DocForge site. The catalog itself is `catalog/catalog.json`, and each entry
+records the repository, its site, its latest release and the DocForge version
+that built it.
 
 ## How a repository gets listed
 
-A repository appears here only after it is released. Its release carries a
-`catalog-entry.json`; add it with:
+A repository appears here only after it is released, and only under the
+package its `family` names. Its release carries a `catalog-entry.json`; add it
+with:
 
 ```bash
 docforge hub add catalog-entry.json \
@@ -16,8 +42,10 @@ docforge hub add catalog-entry.json \
   --version v1.0.0 --release-url https://github.com/<owner>/<repo>/releases/tag/v1.0.0
 ```
 
-Open a pull request with the changed `catalog/catalog.json`; CI checks it
-against the schema. Merging it rebuilds the portal.
+Open a pull request with the changed `catalog/catalog.json`. CI checks it
+against the schema, which refuses an entry without a release, a package that
+takes no repositories, or a document type DocForge does not know. Merging it
+rebuilds the hub.
 
 ## Build locally
 
