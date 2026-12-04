@@ -19,6 +19,8 @@ jobs:
           uv tool install "docforge @ ${source}@${ref}"
       - name: The catalog matches its schema and lists only released work
         run: docforge hub check .
+      - name: Cloud icon packs for the gallery (vendor terms accepted; never committed)
+        run: for pack in aws azure gcp k8s; do docforge icons sync "$pack" --accept-terms; done
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: The portal builds
         run: |
