@@ -12,17 +12,17 @@ and its own site.
 
 | Site | What it holds |
 | --- | --- |
-| DocForge | The tool: core, packages, types, templates, commands and samples |
-| DocForge Hub (this repository) | The catalog: every released example repository, by package |
-| Example sites | One per example repository, with its cases and downloads |
+| [DocForge](https://cesarcastrocuba.github.io/docforge/) | The tool: core, packages, types, templates, commands and samples |
+| [DocForge Hub](https://cesarcastrocuba.github.io/docforge-hub/) (this repository) | The catalog: every released example repository, by package |
+| Example sites | One per example repository, with its cases and downloads, such as [Solutions Architecture Examples](https://cesarcastrocuba.github.io/docforge-solutions-architecture/) |
 
 ## Catalog
 
 | Package | Repositories |
 | --- | --- |
 | Architecture | [DocForge solutions architecture examples](https://github.com/cesarcastrocuba/docforge-solutions-architecture): six worked cases from the *Solutions Architecture Handbook* |
-| Career | None yet; the DocForge site shows the samples |
-| Presentations | None yet; the DocForge site shows the samples |
+| Career | None yet; the [DocForge site](https://cesarcastrocuba.github.io/docforge/packs/curriculum/index.html) shows the samples |
+| Presentations | None yet; the [DocForge site](https://cesarcastrocuba.github.io/docforge/packs/presentation/index.html) shows the samples |
 
 Business and Generic do not take example repositories; their samples are on the
 DocForge site. The catalog itself is `catalog/catalog.json`, and each entry
